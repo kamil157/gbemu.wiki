@@ -18,3 +18,4 @@
 * http://www.emulator101.com/welcome.html
 * https://realboyemulator.wordpress.com/2013/01/01/the-nintendo-game-boy-1/
 * http://www.brianbove.com/blog/2017/05/29/building-a-gameboy-clone-from-scratch-part-1-emulation/
+* https://cturt.github.io/cinoop.html
