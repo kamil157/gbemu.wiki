@@ -1,18 +1,20 @@
 # Welcome to the gbemu wiki!
 
 ### Roms
-https://romsmania.cc/roms/gameboy-color/pokemon-yellow-version-226689
+1. https://github.com/retrio/gb-test-roms
+2. https://romsmania.cc/roms/gameboy-color/tetris-226917
+3. https://romsmania.cc/roms/gameboy/dr-mario-ju-v1-1-227353
+4. https://romsmania.cc/roms/gameboy-color/pokemon-yellow-version-226689
 
 ### Docs
-http://marc.rawer.de/Gameboy/Docs/GBCPUman.pdf
+* http://marc.rawer.de/Gameboy/Docs/GBCPUman.pdf
+* http://techgate.fr/gb-doc/gameboy-opcodes.html
 
-http://techgate.fr/gb-doc/gameboy-opcodes.html
+### Resources
+* https://github.com/gbdev/awesome-gbdev
 
 ### Reading
-https://blog.rekawek.eu/2017/02/09/coffee-gb/
-
-http://www.emulator101.com/welcome.html
-
-https://realboyemulator.wordpress.com/2013/01/01/the-nintendo-game-boy-1/
-
-http://www.brianbove.com/blog/2017/05/29/building-a-gameboy-clone-from-scratch-part-1-emulation/
+* https://blog.rekawek.eu/2017/02/09/coffee-gb/
+* http://www.emulator101.com/welcome.html
+* https://realboyemulator.wordpress.com/2013/01/01/the-nintendo-game-boy-1/
+* http://www.brianbove.com/blog/2017/05/29/building-a-gameboy-clone-from-scratch-part-1-emulation/
