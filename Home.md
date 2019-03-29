@@ -19,10 +19,11 @@
 * https://cturt.github.io/cinoop.html
 
 ### Roms
-1. https://github.com/retrio/gb-test-roms
-2. https://romsmania.cc/roms/gameboy-color/tetris-226917
-3. https://romsmania.cc/roms/gameboy/dr-mario-ju-v1-1-227353
-4. https://romsmania.cc/roms/gameboy-color/pokemon-yellow-version-226689
+* http://gbdev.gg8.se/wiki/articles/Gameboy_Bootstrap_ROM
+* https://github.com/retrio/gb-test-roms
+* https://romsmania.cc/roms/gameboy-color/tetris-226917
+* https://romsmania.cc/roms/gameboy/dr-mario-ju-v1-1-227353
+* https://romsmania.cc/roms/gameboy-color/pokemon-yellow-version-226689
 
 ### Libs
 * http://fmtlib.net/latest/index.html
