@@ -1,5 +1,8 @@
 # Welcome to the gbemu wiki!
 
+### Project issues tracking
+https://trello.com/b/QTPDFl47/gbemu
+
 ### Roms
 1. https://github.com/retrio/gb-test-roms
 2. https://romsmania.cc/roms/gameboy-color/tetris-226917
