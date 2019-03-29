@@ -1,7 +1,7 @@
 # Welcome to the gbemu wiki!
 
 ### Project issues tracking
-https://trello.com/b/QTPDFl47/gbemu
+* https://trello.com/b/QTPDFl47/gbemu
 
 ### Roms
 1. https://github.com/retrio/gb-test-roms
