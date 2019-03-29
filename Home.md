@@ -1,13 +1,7 @@
 # Welcome to the gbemu wiki!
 
-### Project issues tracking
+### Issues tracking
 * https://trello.com/b/QTPDFl47/gbemu
-
-### Roms
-1. https://github.com/retrio/gb-test-roms
-2. https://romsmania.cc/roms/gameboy-color/tetris-226917
-3. https://romsmania.cc/roms/gameboy/dr-mario-ju-v1-1-227353
-4. https://romsmania.cc/roms/gameboy-color/pokemon-yellow-version-226689
 
 ### Docs
 * http://marc.rawer.de/Gameboy/Docs/GBCPUman.pdf
@@ -23,3 +17,9 @@
 * https://realboyemulator.wordpress.com/2013/01/01/the-nintendo-game-boy-1/
 * http://www.brianbove.com/blog/2017/05/29/building-a-gameboy-clone-from-scratch-part-1-emulation/
 * https://cturt.github.io/cinoop.html
+
+### Roms
+1. https://github.com/retrio/gb-test-roms
+2. https://romsmania.cc/roms/gameboy-color/tetris-226917
+3. https://romsmania.cc/roms/gameboy/dr-mario-ju-v1-1-227353
+4. https://romsmania.cc/roms/gameboy-color/pokemon-yellow-version-226689
