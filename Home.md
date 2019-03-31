@@ -27,3 +27,5 @@
 
 ### Libs
 * http://fmtlib.net/latest/index.html
+* https://nlohmann.github.io/json/
+* https://github.com/gabime/spdlog
