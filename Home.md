@@ -6,6 +6,7 @@
 ### Docs
 * http://marc.rawer.de/Gameboy/Docs/GBCPUman.pdf
 * http://techgate.fr/gb-doc/gameboy-opcodes.html
+* https://gekkio.fi/files/gb-docs/gbctr.pdf
 
 ### Resources
 * https://gbdev.github.io/
