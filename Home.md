@@ -12,6 +12,7 @@
 * https://gbdev.github.io/
 * https://github.com/gbdev/awesome-gbdev
 * http://www.emulator-zone.com/doc.php/gba/vboyadvance.html
+* https://www.youtube.com/watch?v=HyzD8pNlpwI
 
 ### Reading
 * https://blog.rekawek.eu/2017/02/09/coffee-gb/
