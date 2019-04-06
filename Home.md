@@ -33,3 +33,4 @@
 * http://fmtlib.net/latest/index.html
 * https://nlohmann.github.io/json/
 * https://github.com/gabime/spdlog
+* https://github.com/catchorg/Catch2
