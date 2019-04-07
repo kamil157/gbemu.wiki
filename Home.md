@@ -13,6 +13,7 @@
 * https://github.com/gbdev/awesome-gbdev
 * http://www.emulator-zone.com/doc.php/gba/vboyadvance.html
 * https://www.youtube.com/watch?v=HyzD8pNlpwI
+* http://bgb.bircd.org/pandocs.htm
 
 ### Reading
 * https://blog.rekawek.eu/2017/02/09/coffee-gb/
@@ -21,6 +22,7 @@
 * http://www.brianbove.com/blog/2017/05/29/building-a-gameboy-clone-from-scratch-part-1-emulation/
 * https://cturt.github.io/cinoop.html
 * https://robdor.com/2016/08/10/gameboy-emulator-half-carry-flag/
+* http://imrannazar.com/GameBoy-Emulation-in-JavaScript:-The-CPU
 
 ### Roms
 * http://gbdev.gg8.se/wiki/articles/Gameboy_Bootstrap_ROM
