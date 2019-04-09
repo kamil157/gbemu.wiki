@@ -11,9 +11,10 @@
 ### Resources
 * https://gbdev.github.io/
 * https://github.com/gbdev/awesome-gbdev
-* http://www.emulator-zone.com/doc.php/gba/vboyadvance.html
 * https://www.youtube.com/watch?v=HyzD8pNlpwI
 * http://bgb.bircd.org/pandocs.htm
+* https://github.com/Baekalfen/PyBoy/blob/master/PyBoy.pdf
+* https://ia801906.us.archive.org/19/items/GameBoyProgManVer1.1/GameBoyProgManVer1.1.pdf
 
 ### Reading
 * https://blog.rekawek.eu/2017/02/09/coffee-gb/
