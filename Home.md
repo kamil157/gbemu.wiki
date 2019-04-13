@@ -29,12 +29,10 @@
 * http://gbdev.gg8.se/wiki/articles/Gameboy_Bootstrap_ROM
 * http://gbdev.gg8.se/files/roms/blargg-gb-tests/
 * https://github.com/retrio/gb-test-roms
-* https://romsmania.cc/roms/gameboy-color/tetris-226917
-* https://romsmania.cc/roms/gameboy/dr-mario-ju-v1-1-227353
-* https://romsmania.cc/roms/gameboy-color/pokemon-yellow-version-226689
 
 ### Libs
 * http://fmtlib.net/latest/index.html
 * https://nlohmann.github.io/json/
 * https://github.com/gabime/spdlog
 * https://github.com/catchorg/Catch2
+* https://doc.qt.io/qt-5/classes.html
